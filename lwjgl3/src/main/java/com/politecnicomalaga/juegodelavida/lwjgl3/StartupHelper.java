@@ -14,7 +14,7 @@
  */
 //Note, the above license and copyright applies to this file only.
 
-package com.politecnicomalaga.libgdxe1.lwjgl3;
+package com.politecnicomalaga.juegodelavida.lwjgl3;
 
 import org.lwjgl.system.macosx.LibC;
 
